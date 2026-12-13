@@ -2,11 +2,11 @@
 
 Analysis code for the study by **Zülal Tannur** (Department of Neuroscience and Cognitive Science, The University of Arizona; ORCID [0009-0002-0695-764X](https://orcid.org/0009-0002-0695-764X)).
 
-64-channel EEG was recorded from 23 adults living in Türkiye (sighted, congenitally low-vision, congenitally blind and with later vision loss) while they perceived five 3D shapes (cone, cube, sphere, pyramid, cylinder) through hearing, touch and vision and then imagined them. Shape was decoded in people the model had never seen (leave-one-subject-out), and the role of visual experience in the format of imagery was examined.
+64-channel EEG was recorded from 23 adults living in Türkiye (sighted, congenitally low-vision, congenitally blind and with later vision loss) while they perceived five 3D shapes (cone, cube, sphere, pyramid, cylinder) by touch and by vision and then imagined them. A third block was designed to cue imagery with the spoken shape name; because the stimulus program stopped each sound before the name in all but the first trial, it is analysed as a negative control (stage 30). Shape was decoded in people the model had never seen (leave-one-subject-out), and the role of visual experience in the format of imagery was examined.
 
 ## Repository layout
 
-The analysis is organised in numbered stages. Each script runs from its own stage folder and reads from / writes to `results/<stage>/`, with input data under `data/` and `participants/` at the repository root.
+The analysis is organised in numbered stages. The Paper column refers to the first version of the manuscript, except for stage 30; in the revised manuscript, the analyses of stages 26–28 and the double dissociation of stage 21 are no longer reported. Each script runs from its own stage folder and reads from / writes to `results/<stage>/`, with input data under `data/` and `participants/` at the repository root.
 
 | Stage | Content | Paper |
 |---|---|---|
@@ -28,7 +28,8 @@ The analysis is organised in numbered stages. Each script runs from its own stag
 | `24_notes_and_signals` | Self-reported imagery strategy and decoded representation | E, Table 9 |
 | `25_stability` | Stability of individual patterns | D5 |
 | `26`–`28` | Responses to the word, measure ranking, word sound and meaning | D4–D5, A3, Table 8, Figures 9, S4 |
-| `29_paper_figures` | All manuscript figures | Figures 1–9, S1–S6 |
+| `29_paper_figures` | Manuscript figures of the first version | Figures 1–9, S1–S6 (first version) |
+| `30_order_timing_controls` | Controls for the fixed stimulus order and timing, Block 1 as a negative control, full-pipeline permutation null, geometry and alpha (specparam) controls, revised figures | Methods, A1–A4, B, C3, D1, Table 3, Figures 3, 7, 9, Table S1 |
 
 ## Requirements
 
